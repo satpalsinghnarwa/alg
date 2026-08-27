@@ -1,0 +1,376 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=ai-legible&utm_source=comment&utm_medium=referral&utm_id=eb974a81-9f4f-4aec-88b1-1f3c55b06f13
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="hosting-provider" content="Netlify">
+<meta name="netlify-deploy" content="https://netlify.new/?utm_campaign=ai-legible&amp;utm_source=meta&amp;utm_medium=referral&amp;utm_id=eb974a81-9f4f-4aec-88b1-1f3c55b06f13">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>rishabh</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+	<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '935368588960014');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=935368588960014&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+.info-box img {
+	width: 100%;
+	border-radius: 10px;
+}
+
+
+body{
+    background:#020b1c;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.card {
+	width: 100%;
+	max-width: 420px;
+	background: linear-gradient(180deg,#000,#000);
+	border: 1px solid rgba(255,255,255,.08);
+	border-radius: 30px;
+	padding: 18px;
+	color: #fff;
+	box-shadow: 0 0 40px rgba(0,255,100,.08);
+}
+
+.top-tag{
+    display:inline-block;
+    padding:6px 14px;
+    border:1px solid rgba(255,196,0,.4);
+    border-radius:30px;
+    color:#ffd84d;
+    font-size:12px;
+    margin-bottom:18px;
+}
+
+.profile{
+    display:flex;
+    gap:14px;
+    align-items:flex-start;
+}
+
+.profile img{
+    width:56px;
+    height:80px;
+    border-radius:10px;
+    object-fit:cover;
+}
+
+.profile-content h2{
+    font-size:18px;
+    line-height:1.3;
+    font-weight:700;
+}
+
+.green-title{
+    color:#22d74d;
+    font-size:16px;
+    margin:10px 0;
+    font-weight:700;
+}
+
+.profile-content p{
+    font-size:12px;
+    color:#d8d8d8;
+    line-height:1.6;
+}
+
+.join-btn {
+	width: 100%;
+	margin: 22px 0 14px;
+	border: none;
+	background: #00a700;
+	color: #000;
+	font-weight: 700;
+	font-size: 20px;
+	padding: 18px;
+	border-radius: 40px;
+	cursor: pointer;
+	transition: .3s;
+	text-align: center;
+}
+
+.join-btn a {
+	color: #000;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+
+.join-btn:hover{
+    transform:translateY(-2px);
+}
+
+.info-box{
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:18px;
+    padding:15px;
+    background:rgba(255,255,255,.02);
+}
+
+.info-box span{
+    color:#ffd200;
+    font-weight:700;
+}
+
+.info-box p{
+    color:#fff;
+    line-height:1.7;
+    font-size:14px;
+}
+
+.tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:18px 0;
+}
+
+.tag{
+    padding:8px 14px;
+    border-radius:25px;
+    background:#132440;
+    border:1px solid rgba(255,255,255,.08);
+    font-size:12px;
+}
+
+.section-title{
+    color:#25d64e;
+    font-size:34px;
+    font-weight:800;
+    line-height:1.2;
+    margin:20px 0;
+}
+
+.feature{
+    display:flex;
+    gap:12px;
+    padding:15px;
+    margin-bottom:12px;
+    border-radius:18px;
+    border:1px solid rgba(255,255,255,.08);
+    background:rgba(255,255,255,.02);
+}
+
+.icon{
+    min-width:28px;
+    width:28px;
+    height:28px;
+    border-radius:50%;
+    background:#ffd83d;
+    color:#000;
+    font-weight:700;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.feature p{
+    font-size:14px;
+    line-height:1.6;
+}
+
+.risk-box{
+    border:1px dashed rgba(255,255,255,.15);
+    border-radius:15px;
+    padding:14px;
+    color:#9eb5cf;
+    font-size:12px;
+    line-height:1.7;
+    margin:15px 0 20px;
+}
+
+.bottom-text{
+    text-align:center;
+    margin-top:14px;
+}
+
+.bottom-text p{
+    color:#fff;
+    font-size:12px;
+    margin-bottom:5px;
+}
+
+.bottom-text span{
+    color:#7389a8;
+    font-size:11px;
+}
+
+@media(max-width:480px){
+
+.card{
+    padding:15px;
+}
+
+.profile{
+    align-items:center;
+}
+
+.profile-content h2{
+    font-size:20px;
+}
+
+.section-title{
+    font-size:28px;
+}
+
+.join-btn{
+    font-size:18px;
+    padding:16px;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+
+   
+
+    <div class="profile">
+
+       
+
+        <div class="profile-content">
+            <h2>BTC Alg@ Tr@ding</h2>
+
+           
+
+           
+        </div>
+
+    </div>
+
+   <div class="join-btn">
+        <a href="https://chat.whatsapp.com/Fnhq3a5gw9UHLYGvuU6LC2" onclick="fbq('track', 'Contact');"> join community</a>
+    </div>
+
+    <div class="info-box">
+       <img src="as.webp"> 
+    </div>
+
+
+   <br>
+    <div class="feature">
+        <div class="icon">✓</div>
+        <p>
+            <strong>MARKET CONDITIONS</strong> —
+            The system checks its predefined conditions.
+        </p>
+    </div>
+
+    <div class="feature">
+        <div class="icon">✓</div>
+        <p>
+            <strong>OPTIONS SELL</strong> —
+           When the required conditions are met, the BTC options-selling position is initiated.
+        </p>
+    </div>
+
+    <div class="feature">
+        <div class="icon">✓</div>
+        <p>
+            <strong>RISK MANAGEMENT</strong> —
+            The position is managed according to predefined risk parameters.
+        </p>
+    </div>
+
+    <div class="feature">
+        <div class="icon">✓</div>
+        <p>
+            <strong>Backtest Capital</strong> —
+            1,00,000
+        </p>
+    </div>
+    
+    
+     <div class="feature">
+        <div class="icon">✓</div>
+        <p>
+            <strong>Algo Tr@ding Education</strong> 
+        </p>
+    </div>
+    
+    
+    <div class="feature">
+        <div class="icon">✓</div>
+        <p>
+            <strong>Algorithm Strategy Updates</strong> 
+        </p>
+    </div>
+    
+    
+    <div class="feature">
+        <div class="icon">✓</div>
+        <p>
+            <strong> 73.64% Historical Win Rate</strong> 
+        </p>
+    </div>
+    
+    <div class="feature">
+        <div class="icon">✓</div>
+        <p>
+            <strong>Brokerage & Charges Analysis</strong> 
+        </p>
+    </div>
+    
+    <div class="feature">
+        <div class="icon">✓</div>
+        <p>
+            <strong>₹34,355 Max Drawdown</strong> 
+        </p>
+    </div>
+    
+    
+    
+    
+   
+
+    <div class="risk-box">
+       Stay updated with market insights, tr@ding education, risk management guidance and daily learning opportunities.
+    </div>
+
+    <div class="join-btn">
+        <a href="https://chat.whatsapp.com/Fnhq3a5gw9UHLYGvuU6LC2" onclick="fbq('track', 'Contact');"> join community</a>
+    </div>
+
+   
+
+</div>
+
+</body>
+</html>
